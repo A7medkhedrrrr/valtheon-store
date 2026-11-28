@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "shop": "Shop",
+    "newIn": "Neuheiten",
+    "contact": "Kontakt",
+    "search": "Produkte suchen...",
+    "bag": "Warenkorb"
+  },
+  "home": {
+    "men": "Herrenkollektion",
+    "women": "Damenkollektion",
+    "kids": "Kinderkollektion"
+  },
+  "shop": {
+    "title": "Shop",
+    "all": "Alle",
+    "men": "Herren",
+    "women": "Damen",
+    "kids": "Kinder",
+    "sortBy": "Sortieren nach",
+    "featured": "Empfohlen",
+    "priceAsc": "Preis: aufsteigend",
+    "priceDesc": "Preis: absteigend",
+    "item": "Artikel",
+    "items": "Artikel",
+    "resultsFor": "Ergebnisse für",
+    "clearSearch": "Suche löschen",
+    "empty": "Keine Treffer. Versuchen Sie ein anderes Wort.",
+    "viewAll": "Alle Produkte ansehen"
+  },
+  "newIn": {
+    "title": "Neuheiten",
+    "subtitle": "Die neuesten Stücke dieser Saison."
+  },
+  "product": {
+    "size": "Größe",
+    "chooseSize": "Bitte zuerst Größe wählen",
+    "addToBag": "In den Warenkorb",
+    "details": "Details",
+    "delivery": "Lieferung und Rückgabe",
+    "deliveryText": "Lieferung in 3 bis 5 Werktagen. Ungetragene Artikel können innerhalb von 14 Tagen zurückgegeben werden.",
+    "related": "Das könnte Ihnen auch gefallen",
+    "quickSize": "Größe wählen"
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "empty": "Ihr Warenkorb ist leer.",
+    "continue": "Weiter einkaufen",
+    "remove": "Entfernen",
+    "summary": "Zusammenfassung",
+    "subtotal": "Zwischensumme",
+    "delivery": "Lieferung",
+    "free": "Kostenlos",
+    "total": "Gesamtsumme",
+    "checkout": "Zur Kasse",
+    "checkoutNote": "Die Kasse ist noch nicht verbunden."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Fragen zu einer Bestellung oder Größe? Schreiben Sie uns, wir antworten innerhalb eines Werktags.",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "hours": "Öffnungszeiten",
+    "hoursText": "Samstag bis Donnerstag, 10:00 bis 18:00 Uhr",
+    "returns": "Rückgabe",
+    "returnsText": "Ungetragene Artikel können innerhalb von 14 Tagen zurückgegeben werden.",
+    "name": "Name",
+    "topic": "Thema",
+    "message": "Nachricht",
+    "send": "Nachricht senden",
+    "thanks": "Vielen Dank",
+    "sentText": "Wir haben Ihre Nachricht erhalten und antworten an",
+    "sendAnother": "Weitere Nachricht senden"
+  },
+  "toast": {
+    "added": "Zum Warenkorb hinzugefügt:",
+    "size": "Größe",
+    "viewBag": "Warenkorb ansehen"
+  },
+  "notFound": {
+    "text": "Diese Seite wurde nicht gefunden.",
+    "back": "Zurück zur Startseite"
+  }
+}

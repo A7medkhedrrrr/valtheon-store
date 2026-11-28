@@ -1,0 +1,85 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "newIn": "New In",
+    "contact": "Contact",
+    "search": "Search products...",
+    "bag": "Bag"
+  },
+  "home": {
+    "men": "Men's Collection",
+    "women": "Women's Collection",
+    "kids": "Children's Collection"
+  },
+  "shop": {
+    "title": "Shop",
+    "all": "All",
+    "men": "Men",
+    "women": "Women",
+    "kids": "Children",
+    "sortBy": "Sort by",
+    "featured": "Featured",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "item": "item",
+    "items": "items",
+    "resultsFor": "Results for",
+    "clearSearch": "Clear search",
+    "empty": "Nothing matches that. Try another word or look at everything.",
+    "viewAll": "View all products"
+  },
+  "newIn": {
+    "title": "New In",
+    "subtitle": "The latest pieces, added this season."
+  },
+  "product": {
+    "size": "Size",
+    "chooseSize": "Choose a size first",
+    "addToBag": "Add to bag",
+    "details": "Details",
+    "delivery": "Delivery and returns",
+    "deliveryText": "Delivery takes 3 to 5 working days. Unworn items can be returned within 14 days.",
+    "related": "You may also like",
+    "quickSize": "Choose a size"
+  },
+  "cart": {
+    "title": "Shopping Bag",
+    "empty": "Your bag is empty.",
+    "continue": "Continue shopping",
+    "remove": "Remove",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "free": "Free",
+    "total": "Total",
+    "checkout": "Checkout",
+    "checkoutNote": "Checkout is not connected yet. Add your payment provider to finish this step."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Questions about an order, sizing or a product? Write to us and we will reply within one working day.",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Opening hours",
+    "hoursText": "Saturday to Thursday, 10:00 to 18:00",
+    "returns": "Returns",
+    "returnsText": "Unworn items can be returned within 14 days of delivery.",
+    "name": "Name",
+    "topic": "Topic",
+    "message": "Message",
+    "send": "Send message",
+    "thanks": "Thank you",
+    "sentText": "We got your message and will reply to",
+    "sendAnother": "Send another message"
+  },
+  "toast": {
+    "added": "Added to bag:",
+    "size": "size",
+    "viewBag": "View bag"
+  },
+  "notFound": {
+    "text": "We could not find that page.",
+    "back": "Back to home"
+  }
+}
