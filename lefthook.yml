@@ -1,0 +1,20 @@
+# Hooks run in non-interactive subshells, so mise auto-activation does not apply.
+# Every command is prefixed with `mise exec --` to pick up the project-pinned tools
+# (Node, pnpm, gitleaks) — see CLAUDE.md hard rule 7.
+
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: '*.{ts,tsx,js,jsx,mjs,cjs,json,md,yaml,yml}'
+      run: mise exec -- pnpm prettier --write {staged_files}
+      stage_fixed: true
+    lint:
+      glob: '*.{ts,tsx,js,jsx,mjs,cjs}'
+      run: mise exec -- pnpm eslint --fix --no-warn-ignored {staged_files}
+      stage_fixed: true
+
+commit-msg:
+  commands:
+    commitlint:
+      run: mise exec -- pnpm commitlint --edit {1}
