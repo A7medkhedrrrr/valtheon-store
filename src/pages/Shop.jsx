@@ -49,11 +49,15 @@ function Shop() {
 
         <div className="shop-bar-right">
           <span className="result-count">
-            {shown.length} {shown.length === 1 ? t('shop.item') : t('shop.items')}
+            {shown.length}{' '}
+            {shown.length === 1 ? t('shop.item') : t('shop.items')}
           </span>
           <label className="sort-label">
             {t('shop.sortBy')}
-            <select value={sort} onChange={(e) => update('sort', e.target.value)}>
+            <select
+              value={sort}
+              onChange={(e) => update('sort', e.target.value)}
+            >
               <option value="featured">{t('shop.featured')}</option>
               <option value="price-asc">{t('shop.priceAsc')}</option>
               <option value="price-desc">{t('shop.priceDesc')}</option>
@@ -65,7 +69,11 @@ function Shop() {
       {q && (
         <p className="search-note">
           {t('shop.resultsFor')} “{q}”.{' '}
-          <button type="button" className="text-link" onClick={() => update('q', '')}>
+          <button
+            type="button"
+            className="text-link"
+            onClick={() => update('q', '')}
+          >
             {t('shop.clearSearch')}
           </button>
         </p>

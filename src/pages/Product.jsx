@@ -57,7 +57,9 @@ function ProductView({ product, related }) {
         <div className="product-detail">
           <p className="crumbs">
             <Link to="/shop">{t('shop.title')}</Link> /{' '}
-            <Link to={`/shop?cat=${product.category}`}>{t(`shop.${product.category}`)}</Link>
+            <Link to={`/shop?cat=${product.category}`}>
+              {t(`shop.${product.category}`)}
+            </Link>
           </p>
           <h1>{product.name}</h1>
           <p className="detail-price">${product.price}</p>
@@ -67,7 +69,9 @@ function ProductView({ product, related }) {
             <div className="size-block">
               <p className="size-label">
                 {t('product.size')}{' '}
-                {missing && <span className="size-error">{t('product.chooseSize')}</span>}
+                {missing && (
+                  <span className="size-error">{t('product.chooseSize')}</span>
+                )}
               </p>
               <div className="size-list">
                 {product.sizes.map((s) => (

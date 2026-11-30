@@ -5,7 +5,6 @@ export function useProductDetails(id) {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    setLoading(true)
     const timer = setTimeout(() => setLoading(false), 150)
     return () => clearTimeout(timer)
   }, [id])

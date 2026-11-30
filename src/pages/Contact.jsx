@@ -76,7 +76,13 @@ function Contact() {
             </label>
             <label>
               {t('contact.email')}
-              <input type="email" name="email" value={form.email} onChange={change} required />
+              <input
+                type="email"
+                name="email"
+                value={form.email}
+                onChange={change}
+                required
+              />
             </label>
             <label>
               {t('contact.topic')}
@@ -88,7 +94,13 @@ function Contact() {
             </label>
             <label>
               {t('contact.message')}
-              <textarea name="message" rows="6" value={form.message} onChange={change} required />
+              <textarea
+                name="message"
+                rows="6"
+                value={form.message}
+                onChange={change}
+                required
+              />
             </label>
             <button type="submit" className="btn-dark">
               {t('contact.send')}

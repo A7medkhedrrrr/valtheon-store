@@ -23,7 +23,8 @@ function ProductSwap({ product }) {
     setPicking(false)
   }
 
-  const displayImg = hovered && product.images?.[1] ? product.images[1] : product.image
+  const displayImg =
+    hovered && product.images?.[1] ? product.images[1] : product.image
 
   return (
     <div

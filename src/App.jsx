@@ -1,5 +1,10 @@
 import { useEffect } from 'react'
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router'
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from 'react-router'
 import CartProvider from './context/CartProvider.jsx'
 import MainLayout from './components/layout/MainLayout.jsx'
 import Home from './pages/Home.jsx'
