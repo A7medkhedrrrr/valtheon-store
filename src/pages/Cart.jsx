@@ -95,7 +95,11 @@ function Cart() {
               <span>{t('cart.total')}</span>
               <span>${total}</span>
             </div>
-            <button type="button" className="btn-dark wide" onClick={() => setNote(true)}>
+            <button
+              type="button"
+              className="btn-dark wide"
+              onClick={() => setNote(true)}
+            >
               {t('cart.checkout')}
             </button>
             {note && <p className="summary-note">{t('cart.checkoutNote')}</p>}
